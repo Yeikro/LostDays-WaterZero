@@ -79,7 +79,7 @@ Narración completa disponible en el GDD.
 ## 📂 Recursos y enlaces
 
 - 📖 [Game Design Document (GDD)](https://docs.google.com/document/d/11vTjkN_W8mLRmzr6xelQIWThxW0mo4A8/edit?usp=sharing&ouid=111860890942019768196&rtpof=true&sd=true)  
-- 🎮 [APK / Descarga del prototipo](APK/LostDays_WaterZero.apk)  
+- 🎮 [APK / Descarga del prototipo](https://drive.google.com/file/d/12-M9ak3xQzLql2kZ3Ahl0LScUxNqIh6h/view?usp=drive_link)  
 - 🎥 [Teaser](https://youtu.be/-FxVxi7GnSk)
 - 🎬 [Gameplay](https://youtu.be/Fds2fYpr4vM)
 
