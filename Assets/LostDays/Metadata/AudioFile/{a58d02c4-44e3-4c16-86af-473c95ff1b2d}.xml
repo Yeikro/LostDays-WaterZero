@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{a58d02c4-44e3-4c16-86af-473c95ff1b2d}">
+		<property name="assetPath">
+			<value>Voz off 1.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>18.2334693877551</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{6f7cb8ed-f1d1-4977-8a69-5f962c10a226}</destination>
+		</relationship>
+	</object>
+</objects>

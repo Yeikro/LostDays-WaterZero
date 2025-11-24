@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Bank" id="{fca7d9d0-4084-4322-9100-db0f74918335}">
+		<property name="name">
+			<value>Menu</value>
+		</property>
+		<relationship name="folder">
+			<destination>{3d9286fc-31da-4706-a57d-d962b1fa4a5a}</destination>
+		</relationship>
+	</object>
+</objects>

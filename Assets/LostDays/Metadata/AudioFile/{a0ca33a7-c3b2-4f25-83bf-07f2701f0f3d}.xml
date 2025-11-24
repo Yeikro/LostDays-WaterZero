@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{a0ca33a7-c3b2-4f25-83bf-07f2701f0f3d}">
+		<property name="assetPath">
+			<value>Moviendose4.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>24</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>17.832000000000001</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{6f7cb8ed-f1d1-4977-8a69-5f962c10a226}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{fd663765-4cd8-42f3-9c0a-d6d6e2e901e5}">
+		<property name="assetPath">
+			<value>Daño1 (1).mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>6.6351020408163262</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{6f7cb8ed-f1d1-4977-8a69-5f962c10a226}</destination>
+		</relationship>
+	</object>
+</objects>

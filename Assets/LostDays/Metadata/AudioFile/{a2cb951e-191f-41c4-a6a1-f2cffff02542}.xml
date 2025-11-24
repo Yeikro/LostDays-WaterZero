@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{a2cb951e-191f-41c4-a6a1-f2cffff02542}">
+		<property name="assetPath">
+			<value>Lost Days audio tutorial.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>79.218458049886621</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{6f7cb8ed-f1d1-4977-8a69-5f962c10a226}</destination>
+		</relationship>
+	</object>
+</objects>

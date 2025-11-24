@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{eed67858-c8b9-41f2-8d91-e7c6072ff040}">
+		<property name="name">
+			<value>LPF</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f3e56bd8-1d17-40d8-9a27-d84bb430cc8d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{feb184c1-d357-426f-a430-aff6c6c10283}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{feb184c1-d357-426f-a430-aff6c6c10283}">
+		<property name="minimum">
+			<value>10</value>
+		</property>
+		<property name="maximum">
+			<value>22</value>
+		</property>
+		<property name="initialValue">
+			<value>10</value>
+		</property>
+		<property name="seekSpeed">
+			<value>40</value>
+		</property>
+	</object>
+</objects>

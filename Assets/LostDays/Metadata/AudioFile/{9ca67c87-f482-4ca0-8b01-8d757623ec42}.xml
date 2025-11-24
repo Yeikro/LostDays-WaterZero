@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="AudioFile" id="{9ca67c87-f482-4ca0-8b01-8d757623ec42}">
+		<property name="assetPath">
+			<value>Cae.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>8.2783125000000002</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{6f7cb8ed-f1d1-4977-8a69-5f962c10a226}</destination>
+		</relationship>
+	</object>
+</objects>

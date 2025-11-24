@@ -1,0 +1,1210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8428599343605455784
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/SinClavos
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/SinClavos
+  Guid:
+    Data1: -1232162220
+    Data2: 1268220109
+    Data3: -692450659
+    Data4: 1537045655
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2250
+--- !u!114 &-7877995604564090516
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: "event:/Ronda1/Da\xF1o"
+  m_EditorClassIdentifier: 
+  Path: "event:/Ronda1/Da\xF1o"
+  Guid:
+    Data1: -178683224
+    Data2: 1169239191
+    Data3: 1494486952
+    Data4: -888817893
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 900
+--- !u!114 &-6918549893350104639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda Final/Inicio ronda final
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda Final/Inicio ronda final
+  Guid:
+    Data1: 901328083
+    Data2: 1102237257
+    Data3: 275447986
+    Data4: -586359986
+  Banks:
+  - {fileID: 5553860826815195227}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 37000
+--- !u!114 &-6734370195022353219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music 2
+  m_EditorClassIdentifier: 
+  Path: event:/Music 2
+  Guid:
+    Data1: 1519280493
+    Data2: 1301479625
+    Data3: -1119365742
+    Data4: -1342614187
+  Banks:
+  - {fileID: -5817685525276896544}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 1
+  Parameters:
+  - {fileID: 5477831218378043443}
+  - {fileID: -1917641863198886630}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 192026
+--- !u!114 &-6348209937995084002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/No esta listo
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/No esta listo
+  Guid:
+    Data1: -1023778050
+    Data2: 1093521503
+    Data3: 1701997702
+    Data4: 127286534
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1436
+--- !u!114 &-5817685525276896544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Music.bank
+  m_EditorClassIdentifier: 
+  Path: ../Documents/FMOD Studio/LostDays/Build/Desktop/Music.bank
+  Name: Music
+  StudioPath: bank:/Music
+  lastModified: 638659039530256619
+  FileSizes:
+  - Name: Desktop
+    Value: 3014688
+  Exists: 1
+--- !u!114 &-5455699692085155091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Explosion Clavos
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Explosion Clavos
+  Guid:
+    Data1: -310108060
+    Data2: 1219121305
+    Data3: -658120055
+    Data4: 2108748799
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2400
+--- !u!114 &-4820245347995918833
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Guia/LPF
+  m_EditorClassIdentifier: 
+  Name: LPF
+  StudioPath: 
+  Min: 10
+  Max: 22
+  Default: 10
+  ID:
+    data1: 713030532
+    data2: 4022947599
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-4673017549237067463
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/Pulso
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/Pulso
+  Guid:
+    Data1: 1878560714
+    Data2: 1298209081
+    Data3: -1033327968
+    Data4: 152531444
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 21306
+--- !u!114 &-4635888878760604479
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Inicio Juego/Inicio
+  m_EditorClassIdentifier: 
+  Path: event:/Inicio Juego/Inicio
+  Guid:
+    Data1: -732160421
+    Data2: 1300762415
+    Data3: 232727688
+    Data4: 1754770906
+  Banks:
+  - {fileID: -101574632826400799}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 19000
+--- !u!114 &-4541907237513520995
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Tutorial.bank
+  m_EditorClassIdentifier: 
+  Path: ../Documents/FMOD Studio/LostDays/Build/Desktop/Tutorial.bank
+  Name: Tutorial
+  StudioPath: bank:/Tutorial
+  lastModified: 638659231601839627
+  FileSizes:
+  - Name: Desktop
+    Value: 4333344
+  Exists: 1
+--- !u!114 &-4428608004213421161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/Cae
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/Cae
+  Guid:
+    Data1: 885488015
+    Data2: 1270910133
+    Data3: -1987845968
+    Data4: 255828816
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 12000
+--- !u!114 &-4095821823184488874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Historia1
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Historia1
+  Guid:
+    Data1: 1756113281
+    Data2: 1207203008
+    Data3: 1077486241
+    Data4: 1868672162
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 79218
+--- !u!114 &-3932593362307445013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Monstruo/Volume
+  m_EditorClassIdentifier: 
+  Name: Volume
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 298720980
+    data2: 2895035881
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-3616771478577650439
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Voz Off 4
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Voz Off 4
+  Guid:
+    Data1: 607250094
+    Data2: 1160069432
+    Data3: 849983113
+    Data4: 375291746
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 7100
+--- !u!114 &-3442308316654743645
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Perdio
+  m_EditorClassIdentifier: 
+  Path: event:/Perdio
+  Guid:
+    Data1: -913310253
+    Data2: 1287240726
+    Data3: -925268837
+    Data4: -891838632
+  Banks:
+  - {fileID: -101574632826400799}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5500
+--- !u!114 &-3238002648299655185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/InicioRonda1
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/InicioRonda1
+  Guid:
+    Data1: -1025123575
+    Data2: 1104499441
+    Data3: -1530737266
+    Data4: -733034610
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 54634
+--- !u!114 &-3045681381416358794
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Acierto
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Acierto
+  Guid:
+    Data1: -1690324423
+    Data2: 1204389111
+    Data3: 1544352945
+    Data4: 499791330
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 460
+--- !u!114 &-2248583087790956988
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Guia
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Guia
+  Guid:
+    Data1: 1989851869
+    Data2: 1108001484
+    Data3: 489815974
+    Data4: 1886349737
+  Banks:
+  - {fileID: -5817685525276896544}
+  IsStream: 0
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -4820245347995918833}
+  - {fileID: 1158081062042675506}
+  - {fileID: -1431313449872179843}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 850
+--- !u!114 &-2163376033777445179
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/AciertoMonstruo
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/AciertoMonstruo
+  Guid:
+    Data1: -858973073
+    Data2: 1239772541
+    Data3: -1612315725
+    Data4: -1270027608
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 560
+--- !u!114 &-1917641863198886630
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Music 2/Volume
+  m_EditorClassIdentifier: 
+  Name: Volume
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 298720980
+    data2: 2895035881
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-1859700470708662470
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Monstruo/LPF
+  m_EditorClassIdentifier: 
+  Name: LPF
+  StudioPath: 
+  Min: 10
+  Max: 22
+  Default: 10
+  ID:
+    data1: 713030532
+    data2: 4022947599
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-1451893016210822567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Recarga y Voz Off 4
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Recarga y Voz Off 4
+  Guid:
+    Data1: 794905336
+    Data2: 1129993115
+    Data3: 852293033
+    Data4: -1421187780
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 9300
+--- !u!114 &-1431313449872179843
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Guia/Loop
+  m_EditorClassIdentifier: 
+  Name: Loop
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2211629507
+    data2: 2464097293
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &-1154565659703652367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Disparo
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Disparo
+  Guid:
+    Data1: -1941321369
+    Data2: 1096043117
+    Data3: 1526253474
+    Data4: -1338120648
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 275
+--- !u!114 &-729402952134124767
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/Ambiente
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/Ambiente
+  Guid:
+    Data1: -1450942317
+    Data2: 1275803861
+    Data3: -399105621
+    Data4: 51085181
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 198500
+--- !u!114 &-502394676390896851
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music
+  m_EditorClassIdentifier: 
+  Path: event:/Music
+  Guid:
+    Data1: -291737788
+    Data2: 1322525722
+    Data3: -1559054975
+    Data4: -1181564198
+  Banks:
+  - {fileID: -5817685525276896544}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 192026
+--- !u!114 &-281019208235379561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: ../Documents/FMOD Studio/LostDays/Build/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 638659552785498610
+  FileSizes:
+  - Name: Desktop
+    Value: 1036
+  Exists: 1
+--- !u!114 &-257336061837437231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/Monstruo
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/Monstruo
+  Guid:
+    Data1: -964401493
+    Data2: 1169939659
+    Data3: -1600570463
+    Data4: -2144311368
+  Banks:
+  - {fileID: -5817685525276896544}
+  IsStream: 1
+  Is3D: 1
+  IsOneShot: 0
+  Parameters:
+  - {fileID: -3932593362307445013}
+  - {fileID: -1859700470708662470}
+  - {fileID: 6137204370817348130}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 16400
+--- !u!114 &-101574632826400799
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Menu.bank
+  m_EditorClassIdentifier: 
+  Path: ../Documents/FMOD Studio/LostDays/Build/Desktop/Menu.bank
+  Name: Menu
+  StudioPath: bank:/Menu
+  lastModified: 638659380062224132
+  FileSizes:
+  - Name: Desktop
+    Value: 460192
+  Exists: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: 265464992996348419}
+  - {fileID: -281019208235379561}
+  - {fileID: -5817685525276896544}
+  - {fileID: -101574632826400799}
+  - {fileID: -4541907237513520995}
+  - {fileID: 155979554628824384}
+  - {fileID: 5553860826815195227}
+  EditorEvents:
+  - {fileID: -502394676390896851}
+  - {fileID: -6734370195022353219}
+  - {fileID: -2248583087790956988}
+  - {fileID: -4095821823184488874}
+  - {fileID: -1154565659703652367}
+  - {fileID: -3045681381416358794}
+  - {fileID: -8428599343605455784}
+  - {fileID: 2648454113287749185}
+  - {fileID: -3616771478577650439}
+  - {fileID: 3766435630537548333}
+  - {fileID: -1451893016210822567}
+  - {fileID: -5455699692085155091}
+  - {fileID: 8749284653507818486}
+  - {fileID: -3238002648299655185}
+  - {fileID: -729402952134124767}
+  - {fileID: -2163376033777445179}
+  - {fileID: -257336061837437231}
+  - {fileID: -6348209937995084002}
+  - {fileID: 5615638195208374399}
+  - {fileID: -7877995604564090516}
+  - {fileID: -4428608004213421161}
+  - {fileID: -4673017549237067463}
+  - {fileID: -4635888878760604479}
+  - {fileID: -3442308316654743645}
+  - {fileID: 5689720947406684984}
+  - {fileID: 6665325421234657528}
+  - {fileID: 7460074724352885755}
+  - {fileID: 2780462990577845390}
+  - {fileID: -6918549893350104639}
+  - {fileID: 223349693975404034}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: -281019208235379561}
+  StringsBanks:
+  - {fileID: 265464992996348419}
+  cacheTime: 638659552788322865
+  cacheVersion: 131620
+--- !u!114 &155979554628824384
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Ronda1.bank
+  m_EditorClassIdentifier: 
+  Path: ../Documents/FMOD Studio/LostDays/Build/Desktop/Ronda1.bank
+  Name: Ronda1
+  StudioPath: bank:/Ronda1
+  lastModified: 638659552788322865
+  FileSizes:
+  - Name: Desktop
+    Value: 4242400
+  Exists: 1
+--- !u!114 &223349693975404034
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/No esta listo 2
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/No esta listo 2
+  Guid:
+    Data1: 624405218
+    Data2: 1147919139
+    Data3: -1112669276
+    Data4: -21269421
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3062
+--- !u!114 &265464992996348419
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: ../Documents/FMOD Studio/LostDays/Build/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 638659552785558788
+  FileSizes:
+  - Name: Desktop
+    Value: 2428
+  Exists: 1
+--- !u!114 &1158081062042675506
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Guia/Volume
+  m_EditorClassIdentifier: 
+  Name: Volume
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 298720980
+    data2: 2895035881
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &2648454113287749185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Recarga
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Recarga
+  Guid:
+    Data1: -824268570
+    Data2: 1276819441
+    Data3: -1927911238
+    Data4: 1916475635
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1800
+--- !u!114 &2780462990577845390
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda Final/Final
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda Final/Final
+  Guid:
+    Data1: 1057902655
+    Data2: 1137437330
+    Data3: 87798195
+    Data4: 333780495
+  Banks:
+  - {fileID: 5553860826815195227}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 41959
+--- !u!114 &3766435630537548333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/Voz Off 3 y SinClavos
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/Voz Off 3 y SinClavos
+  Guid:
+    Data1: 1206588655
+    Data2: 1232214670
+    Data3: 696476063
+    Data4: 1829697479
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 6150
+--- !u!114 &5477831218378043443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Music 2/LPF
+  m_EditorClassIdentifier: 
+  Name: LPF
+  StudioPath: 
+  Min: 10
+  Max: 22
+  Default: 10
+  ID:
+    data1: 713030532
+    data2: 4022947599
+  Type: 0
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &5553860826815195227
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/RondaFinal.bank
+  m_EditorClassIdentifier: 
+  Path: ../Documents/FMOD Studio/LostDays/Build/Desktop/RondaFinal.bank
+  Name: RondaFinal
+  StudioPath: bank:/RondaFinal
+  lastModified: 638659396001406358
+  FileSizes:
+  - Name: Desktop
+    Value: 1254176
+  Exists: 1
+--- !u!114 &5615638195208374399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/Final Ronda 1
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/Final Ronda 1
+  Guid:
+    Data1: -1793500578
+    Data2: 1194205055
+    Data3: 662587277
+    Data4: 95294706
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 36836
+--- !u!114 &5689720947406684984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda1/Explosion de clavos lista
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda1/Explosion de clavos lista
+  Guid:
+    Data1: 85595000
+    Data2: 1271238047
+    Data3: 624894133
+    Data4: -1827946285
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1802
+--- !u!114 &6137204370817348130
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/Monstruo/Loop
+  m_EditorClassIdentifier: 
+  Name: Loop
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 2211629507
+    data2: 2464097293
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &6665325421234657528
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Gano
+  m_EditorClassIdentifier: 
+  Path: event:/Gano
+  Guid:
+    Data1: -1012860342
+    Data2: 1303279226
+    Data3: -291556730
+    Data4: -1146772605
+  Banks:
+  - {fileID: -101574632826400799}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 7800
+--- !u!114 &7460074724352885755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Ronda Final/Ambiente 2
+  m_EditorClassIdentifier: 
+  Path: event:/Ronda Final/Ambiente 2
+  Guid:
+    Data1: -875608548
+    Data2: 1239777722
+    Data3: 210809743
+    Data4: 1515734175
+  Banks:
+  - {fileID: 155979554628824384}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 198500
+--- !u!114 &8749284653507818486
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Tutorial/FinalTutorial
+  m_EditorClassIdentifier: 
+  Path: event:/Tutorial/FinalTutorial
+  Guid:
+    Data1: 1511154267
+    Data2: 1079938258
+    Data3: -83489653
+    Data4: 1004176721
+  Banks:
+  - {fileID: -4541907237513520995}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 156084

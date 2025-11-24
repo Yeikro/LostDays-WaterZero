@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="EventFolder" id="{d1c17e26-60cb-429d-9a66-6f1e9d43137b}">
+		<property name="name">
+			<value>Ronda Final</value>
+		</property>
+		<relationship name="folder">
+			<destination>{93f0e20e-8945-47bc-bf5c-e16cf182d85e}</destination>
+		</relationship>
+	</object>
+</objects>

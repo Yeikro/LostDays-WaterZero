@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="Bank" id="{b69ee5e8-9801-484c-ba0f-77680b638ea5}">
+		<property name="name">
+			<value>RondaFinal</value>
+		</property>
+		<relationship name="folder">
+			<destination>{3d9286fc-31da-4706-a57d-d962b1fa4a5a}</destination>
+		</relationship>
+	</object>
+</objects>

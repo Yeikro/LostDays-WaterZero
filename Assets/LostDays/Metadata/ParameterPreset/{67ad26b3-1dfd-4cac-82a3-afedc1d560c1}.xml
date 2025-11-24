@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{67ad26b3-1dfd-4cac-82a3-afedc1d560c1}">
+		<property name="name">
+			<value>Volume</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f3e56bd8-1d17-40d8-9a27-d84bb430cc8d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{d52e02ac-8c4a-49c2-9f35-05349ac803fd}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{d52e02ac-8c4a-49c2-9f35-05349ac803fd}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+		<property name="seekSpeed">
+			<value>1.8999999761581421</value>
+		</property>
+	</object>
+</objects>

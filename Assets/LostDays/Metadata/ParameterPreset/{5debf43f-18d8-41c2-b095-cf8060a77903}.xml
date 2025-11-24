@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.02.00">
+	<object class="ParameterPreset" id="{5debf43f-18d8-41c2-b095-cf8060a77903}">
+		<property name="name">
+			<value>Loop</value>
+		</property>
+		<relationship name="folder">
+			<destination>{f3e56bd8-1d17-40d8-9a27-d84bb430cc8d}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{7b05c65f-8eda-4da1-af07-518811f22c69}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{7b05c65f-8eda-4da1-af07-518811f22c69}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
